@@ -8,7 +8,7 @@ export default function LandingPage() {
       <header className="landing-nav">
         <span className="brand">StreamSphere</span>
         <div className="landing-nav-actions">
-          <Link className="ghost-btn" to="/login">Login</Link>
+          {/* <Link className="ghost-btn" to="/login">Login</Link> */}
           <Link className="primary-btn" to="/register">Get Started</Link>
         </div>
       </header>
