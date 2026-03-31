@@ -1,4 +1,5 @@
 import { Navigate, Route, Routes } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
 import NavBar from "./components/NavBar";
 import HomePage from "./pages/HomePage";
 import BrowsePage from "./pages/BrowsePage";
@@ -25,6 +26,7 @@ export default function App() {
 
   return (
     <div className="app">
+      <Analytics />
       {isAuthenticated && <NavBar />}
       {isAuthenticated && <AdSlot placement="top" className="ad-top" />}
       <Routes>
